@@ -227,3 +227,4 @@ metabric_data/
 *.gz
 *.tsv
 data_mrna_illumina_microarray.txt
+.DS_Store
