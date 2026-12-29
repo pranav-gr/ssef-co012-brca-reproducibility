@@ -7,7 +7,7 @@ import pandas as pd
 import requests
 
 OUTPUT_DIR = "outputs"
-OUTPUT_CSV = os.path.join(OUTPUT_DIR, "category_c_go_reactome_129_genes.csv")
+OUTPUT_CSV = os.path.join(OUTPUT_DIR, "category_c_auto_scorer.csv")
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
