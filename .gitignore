@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+geo_data/
+metabric_data/
+*.gz
+*.tsv
+data_mrna_illumina_microarray.txt
