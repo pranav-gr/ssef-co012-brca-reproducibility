@@ -1,0 +1,11 @@
+# Google Colab runtime snapshot (December 2026)
+# Core pipeline dependencies
+numpy==2.4.6
+pandas==2.2.3
+requests==2.34.2
+scikit-learn==1.6.1
+scipy==1.16.3
+
+# Optional (Colab-only Google Sheets integration used in Stage 2)
+# gspread
+# google-auth
