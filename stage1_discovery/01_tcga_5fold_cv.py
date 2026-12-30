@@ -4,7 +4,6 @@
 # Required Files:
 # (1) HiseqV2.gz
 # (2) pam50_patient_data - pam50_patient_data.csv
-# (3) have_fun.jpg (just kidding)
 
 # Please upload these files to Colab under "data". If not downloaded, please refer to Repo's README
 
