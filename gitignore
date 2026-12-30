@@ -103,8 +103,6 @@ ipython_config.py
 
 # poetry
 #   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
-#   This is especially recommended for binary packages to ensure reproducibility, and is more
-#   commonly ignored for libraries.
 #   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
 # poetry.lock
 # poetry.toml
@@ -222,9 +220,28 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Local data directory (raw downloaded cohorts & large matrices)
+data/*
+!data/.gitkeep
+# Uncomment below if you want the small TCGA label file tracked in the repo:
+# !data/pam50_patient_data - pam50_patient_data.csv
+
+# Legacy data folders (just in case)
 geo_data/
 metabric_data/
+
+# Generated pipeline outputs
+outputs/*
+!outputs/.gitkeep
+
+# Large raw data archives anywhere in the repo
 *.gz
 *.tsv
-data_mrna_illumina_microarray.txt
+*.zip
+*.tar
+*.tar.gz
+
+# macOS / Editor files
 .DS_Store
+.vscode/
+.idea/
