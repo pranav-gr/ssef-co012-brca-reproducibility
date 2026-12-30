@@ -1,5 +1,5 @@
 # This code queries PubMed and MyGene.info across the deduplicated 129-gene panel (RF Top 50, LR Top 50, and PAM50) to fetch tiered, 
-# non-review literature evidence for Categories A and B while excluding Stage 3 validation cohorts.
+# non-review literature evidence for Categories A and B while excluding Stage 3 validation cohorts, and saves them to a csv file.
 
 # Required Files:
 # (1) For example, nothing
