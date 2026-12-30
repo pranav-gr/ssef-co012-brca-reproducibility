@@ -1,3 +1,6 @@
+# This code pulls Gene Ontology (BP/MF/CC) evidence codes and Reactome pathways from MyGene.info for the deduplicated 129-gene panel 
+# to assign Category C scores (0–3).
+
 # Required Files:
 # (1) Hopes and Dreams
 
