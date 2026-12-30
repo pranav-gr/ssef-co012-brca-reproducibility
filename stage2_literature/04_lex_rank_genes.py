@@ -1,3 +1,6 @@
+# This code ranks genes lexicographically from `data/scores_final.csv` in priority order (CAT A → CAT B → CAT C → CAT D), prints the Top 50 panel and flags
+# any cutoff ties, and logs genes with missing scores.
+
 # File Requirements:
 # (1) scores_final.csv (with Gene name in column 1 and headers: CAT A, CAT B, CAT C, CAT D - refer to README for template)
 
