@@ -41,11 +41,11 @@ pip install -r requirements.txt
 Core dependencies in `requirements.txt`:
 
 ```text
-numpy
-pandas
-scikit-learn
-requests
-scipy
+numpy==2.4.6
+pandas==2.2.3
+requests==2.34.2
+scikit-learn==1.6.1
+scipy==1.16.3
 ```
 
 Create a `data/` directory in the repository root (in Google Colab, upload files to `/content/data/`). All scripts create `outputs/` automatically when saving results.
@@ -59,7 +59,7 @@ Place these files inside `data/` before running the corresponding stage. Keep `.
 | Stage | Script(s) | Required File(s) in `data/` | Source Portal |
 | :--- | :--- | :--- | :--- |
 | **Stage 1 (TCGA-BRCA)** | `01_tcga_5fold_cv.py` | `HiSeqV2.gz`<br>`pam50_patient_data - pam50_patient_data.csv` | [UCSC Xena Hub](https://xenabrowser.net/datapages/) |
-| **Stage 2 (Literature & GO)** | `02_pubmed_literature_fetcher.py`<br>`03_category_c_auto_scorer` | None (queries PubMed and MyGene.info directly) | Public REST APIs |
+| **Stage 2 (Literature & GO)** | `02_pubmed_literature_fetcher.py`<br>`03_category_c_auto_scorer.py` | None (queries PubMed and MyGene.info directly) | Public REST APIs |
 | **Stage 2 (Ranking)** | `04_lex_rank_genes.py` | `scores_final.csv` (see template below) | Generated from Stage 2 scoring |
 | **Stage 3 (SCAN-B)** | `05_scanb_5class_benchmark.py`<br>`06_scanb_ihc_3class_oof.py` | `GSE96058_gene_expression_3273_samples_and_136_replicates_transformed.csv.gz`<br>`GSE96058-GPL11154_series_matrix.txt.gz`<br>`GSE96058-GPL18573_series_matrix.txt.gz` | [NCBI GEO — GSE96058](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96058) |
 | **Stage 3 (METABRIC)** | `07_metabric_5class_benchmark.py`<br>`08_metabric_ihc_3class_benchmark.py` | `METABRIC.tsv.gz`<br>`METABRIC_metadata.tsv` | [Zenodo — METABRIC (18272235)](https://zenodo.org/records/18272235) |
@@ -104,7 +104,7 @@ Queries primary research papers (excluding reviews) and Gene Ontology/Reactome a
 
 ```bash
 python3 stage2_literature/02_pubmed_literature_fetcher.py
-python3 stage2_literature/03_category_c_go_reactome.py
+python3 stage2_literature/03_category_c_auto_scorer.py
 python3 stage2_literature/04_lex_rank_genes.py
 ```
 
