@@ -10,7 +10,7 @@
 # (3) GSE96058-GPL18573_series_matrix.txt.gz
 
 # Run this code in the same notebook as 05_scanb_5class_benchmark.py for convenience
-# Otherwise, uploadd these files to Colab under "data". If not downloaded, please refer to Repo's README
+# Otherwise, upload these files to Colab under "data". If not downloaded, please refer to Repo's README
 
 import gzip
 import os
