@@ -113,7 +113,7 @@ def harmonize_ihc_3class(meta_df):
     if er_col is None or her2_col is None:
         raise ValueError(f"Required ER/HER2 columns not found. Available: {list(meta_df.columns)}")
 
-    er_pos = {"POSITIVE", "POSITVE", "POS", "1", "1.0", "ER+", "POSITIVE (IHC)"}
+    er_pos = {"POSITIVE", "POSITVE", "POS", "1", "1.0", "ER+", "POSITIVE (IHC)"} # "POSITVE" matches raw typo in METABRIC_metadata.tsv
     er_neg = {"NEGATIVE", "NEG", "0", "0.0", "ER-", "NEGATIVE (IHC)"}
     her2_pos = {"POSITIVE", "POS", "1", "1.0", "HER2+", "GAIN", "AMP", "AMPLIFIED"}
     her2_neg = {"NEGATIVE", "NEG", "0", "0.0", "HER2-", "NEUTRAL", "LOSS", "NORMAL"}
