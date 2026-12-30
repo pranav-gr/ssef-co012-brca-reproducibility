@@ -1,3 +1,6 @@
+# This code runs 5-fold stratified cross-validation on TCGA-BRCA expression data using Random Forest and Logistic Regression to 
+# output out-of-fold metrics and top gene rankings.
+
 # Required Files:
 # (1) HiseqV2.gz
 # (2) pam50_patient_data - pam50_patient_data.csv
